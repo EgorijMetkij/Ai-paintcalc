@@ -6,3 +6,10 @@
 ```bash
 python pipeline.py
 ```
+
+## Установка
+
+```bash
+pkg install python tesseract tesseract-data-rus poppler
+pip install -r requirements.txt
+```
